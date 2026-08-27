@@ -1,0 +1,89 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+:root {
+  --primary-clr: #000000;
+  --secondary-clr: #01b9e0;
+  --logo-bg-clr: #177dc3;
+  --blue-clr: #1264ec;
+  --blue-light-clr: #d9f6ff;
+
+  --primary-text-clr: #080808;
+  --secondary-text-clr: #757575;
+
+  --white-clr: #ffffff;
+  --black-clr: #000000;
+
+  --danger-clr: #ff0000;
+
+  --gray-500-clr: #999999;
+
+  --primary-font: "Inter", sans-serif;
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-h2: 2rem;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--primary-font);
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  outline: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+@media only screen and (max-width: 1024px) {
+  body {
+    zoom: 80%;
+  }
+}
+
+
+@media screen and (min-resolution: 101dpi) and (max-resolution: 200dpi),
+  screen and (-webkit-min-device-pixel-ratio: 1.1)
+    and (-webkit-max-device-pixel-ratio: 2),
+  screen and (min-resolution: 1.1dppx)
+    and (max-resolution: 2dppx) {
+
+  body {
+    zoom: 75%;
+  }
+
+  /* .welcome_text h1 {
+    font-size: 1.8rem !important;
+  }
+
+  .welcome_text p {
+    font-size: 0.95rem !important;
+  } */
+
+   .login_page_wraper {
+    height: 133.333vh;
+  }
+}
